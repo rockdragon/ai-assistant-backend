@@ -1,0 +1,2 @@
+2026-01-13 23:19:31.849 | INFO     | src.config.config:load_config:20 - [RUNNING_MODE] development
+2026-01-13 23:19:31.850 | INFO     | src.config.config:load_config:37 - [DEBUG_MODE] False

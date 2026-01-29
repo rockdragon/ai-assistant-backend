@@ -1,0 +1,3 @@
+OPENAI_API_KEY: sk-xxx-xxx
+DATABASE_URL: DB/dev.db
+DEBUG_MODE: False
