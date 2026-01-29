@@ -3,7 +3,7 @@
 ## 事前準備
 
 1. .env.developmentを作る
-```
+```editorconfig
 _JP_SPEAKING_APP_RUNNING_MODE=development
 _JP_SPEAKING_APP_OPENAI_API_KEY=[あなたの OPENAI API KEY]
 _JP_SPEAKING_APP_API_INVOKE_TOKEN=[あなたの MCPサーバーの BEARER TOKEN]
